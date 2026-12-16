@@ -1,0 +1,9 @@
+project: savantenvs/projectaria_tools
+target: aea_speech
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/aea_speech/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_aea_speech
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/projectaria_tools
+target: online_calib_state_json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/online_calib_state_json/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_online_calib_state_json
+    libfuzzer: true
+    timeout: 5

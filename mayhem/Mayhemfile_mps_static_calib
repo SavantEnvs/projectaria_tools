@@ -1,0 +1,9 @@
+project: savantenvs/projectaria_tools
+target: mps_static_calib
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mps_static_calib/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mps_static_calib
+    libfuzzer: true
+    timeout: 5

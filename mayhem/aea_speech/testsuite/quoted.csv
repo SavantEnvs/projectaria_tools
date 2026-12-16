@@ -1,0 +1,4 @@
+startTime_ns,endTime_ns,written,confidence
+100,200,"hello, world",0.5
+200,300,there.,0.9
+400,500,why?,0.1

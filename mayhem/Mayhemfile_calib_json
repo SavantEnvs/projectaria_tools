@@ -1,0 +1,9 @@
+project: savantenvs/projectaria_tools
+target: calib_json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/calib_json/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_calib_json
+    libfuzzer: true
+    timeout: 5

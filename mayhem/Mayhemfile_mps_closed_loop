@@ -1,0 +1,9 @@
+project: savantenvs/projectaria_tools
+target: mps_closed_loop
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mps_closed_loop/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mps_closed_loop
+    libfuzzer: true
+    timeout: 5

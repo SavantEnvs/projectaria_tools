@@ -1,0 +1,9 @@
+project: savantenvs/projectaria_tools
+target: mps_eye_gaze
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mps_eye_gaze/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mps_eye_gaze
+    libfuzzer: true
+    timeout: 5
